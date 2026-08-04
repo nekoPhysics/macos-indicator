@@ -1,0 +1,21 @@
+# Build output (.app bundle & binaries)
+/build/macos_indicator.app/
+/dist/
+/macos_indicator
+*.o
+*.a
+
+# Go
+*.test
+*.out
+*.profraw
+coverage.*
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.idea/
+.vscode/
+*.swp
